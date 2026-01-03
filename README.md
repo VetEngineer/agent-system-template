@@ -6,6 +6,9 @@ Claude Code 기반 에이전트 시스템으로 웹페이지를 자동으로 분
 
 ```
 hakham_agents_system_mk1/
+├── .claude/
+│   ├── agents/          # Claude Code 에이전트 정의 파일들
+│   └── skills/          # Codex/Claude 스킬 정의 및 스크립트
 ├── claude/
 │   └── agents/          # Claude Code 서브에이전트 정의 파일들
 ├── prompts/            # 재사용 가능한 프롬프트 템플릿
