@@ -1,0 +1,26 @@
+{
+  "name": "hakham-agents-scripts",
+  "version": "1.0.0",
+  "description": "Automation scripts for Claude Agent System",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "tsx scrape-website.ts",
+    "analyze": "tsx analyze-page.ts",
+    "generate": "tsx generate-components.ts",
+    "build": "tsc",
+    "dev": "tsx --watch"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "sharp": "^0.33.0",
+    "cheerio": "^1.0.0-rc.12",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/fs-extra": "^11.0.4",
+    "typescript": "^5.3.0",
+    "tsx": "^4.6.0"
+  },
+  "type": "module"
+}
